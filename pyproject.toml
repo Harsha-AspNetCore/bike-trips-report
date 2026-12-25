@@ -1,0 +1,18 @@
+[project]
+name = "bike-trips-report"
+version = "0.1.0"
+description = "City Bike Trips Report: explore a year of bike-share trips with pandas, seaborn and Plotly, and publish the findings"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "nbconvert>=7.17.2",
+    "pandas>=3.1.2",
+    "plotly>=7.3.0",
+    "pyarrow>=26.0.1",
+    "seaborn>=0.13.2",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]

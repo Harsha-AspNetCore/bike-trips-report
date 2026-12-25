@@ -1,0 +1,13 @@
+# Environments and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Downloaded data, models and run outputs
+data/raw/
+models/
+mlruns/
+checkpoints/

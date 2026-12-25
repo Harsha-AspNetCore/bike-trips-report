@@ -1,0 +1,61 @@
+dealer_id,dealer_name,city,state,latitude,longitude
+D001,Houston Auto Center,Houston,TX,29.7874,-95.3761
+D002,Dallas Motors,Dallas,TX,32.8159,-96.7803
+D003,Austin Car Depot,Austin,TX,30.2294,-97.6924
+D004,San Antonio Auto Sales,San Antonio,TX,29.4461,-98.4614
+D005,Fort Worth Pre-Owned,Fort Worth,TX,32.7228,-97.335
+D006,El Paso Auto Mart,El Paso,TX,31.7471,-106.4473
+D007,Plano Auto Center,Plano,TX,33.0344,-96.6677
+D008,Lubbock Motors,Lubbock,TX,33.5743,-101.8873
+D009,Los Angeles Car Depot,Los Angeles,CA,34.0555,-118.2836
+D010,San Diego Auto Sales,San Diego,CA,32.7528,-117.1468
+D011,San Jose Pre-Owned,San Jose,CA,37.3658,-121.9045
+D012,Sacramento Auto Mart,Sacramento,CA,38.6271,-121.4507
+D013,Fresno Auto Center,Fresno,CA,36.7678,-119.8205
+D014,Riverside Motors,Riverside,CA,33.9467,-117.4456
+D015,Oakland Car Depot,Oakland,CA,37.7654,-122.2517
+D016,Miami Auto Sales,Miami,FL,25.7845,-80.1432
+D017,Orlando Pre-Owned,Orlando,FL,28.5226,-81.393
+D018,Tampa Auto Mart,Tampa,FL,27.947,-82.4911
+D019,Jacksonville Auto Center,Jacksonville,FL,30.293,-81.6624
+D020,Fort Myers Motors,Fort Myers,FL,26.6127,-81.853
+D021,Tallahassee Car Depot,Tallahassee,FL,30.4337,-84.2467
+D022,Atlanta Auto Sales,Atlanta,GA,33.77,-84.4088
+D023,Savannah Pre-Owned,Savannah,GA,32.1132,-81.0595
+D024,Augusta Auto Mart,Augusta,GA,33.4587,-81.9912
+D025,Macon Auto Center,Macon,GA,32.8582,-83.666
+D026,Charlotte Motors,Charlotte,NC,35.2,-80.8893
+D027,Raleigh Car Depot,Raleigh,NC,35.8087,-78.6235
+D028,Greensboro Auto Sales,Greensboro,NC,36.0905,-79.7619
+D029,Durham Pre-Owned,Durham,NC,35.9859,-78.8931
+D030,Columbus Auto Mart,Columbus,OH,39.924,-83.0385
+D031,Cleveland Auto Center,Cleveland,OH,41.5168,-81.6929
+D032,Cincinnati Motors,Cincinnati,OH,39.1065,-84.4835
+D033,Toledo Car Depot,Toledo,OH,41.6635,-83.5346
+D034,Dayton Auto Sales,Dayton,OH,39.7659,-84.2096
+D035,Chicago Pre-Owned,Chicago,IL,41.8331,-87.6363
+D036,Naperville Auto Mart,Naperville,IL,41.7215,-88.1591
+D037,Springfield Auto Center,Springfield,IL,39.8153,-89.6766
+D038,Peoria Motors,Peoria,IL,40.6458,-89.6119
+D039,Phoenix Car Depot,Phoenix,AZ,33.4294,-112.0538
+D040,Tucson Auto Sales,Tucson,AZ,32.2257,-110.9416
+D041,Mesa Pre-Owned,Mesa,AZ,33.4364,-111.8394
+D042,Scottsdale Auto Mart,Scottsdale,AZ,33.5214,-111.9633
+D043,Denver Auto Center,Denver,CO,39.6923,-105.031
+D044,Colorado Springs Motors,Colorado Springs,CO,38.8522,-104.8238
+D045,Aurora Car Depot,Aurora,CO,39.6961,-104.8299
+D046,Fort Collins Auto Sales,Fort Collins,CO,40.5552,-105.0604
+D047,Seattle Pre-Owned,Seattle,WA,47.6046,-122.3419
+D048,Spokane Auto Mart,Spokane,WA,47.6402,-117.417
+D049,Tacoma Auto Center,Tacoma,WA,47.2362,-122.4812
+D050,Bellevue Motors,Bellevue,WA,47.5718,-122.1538
+D051,Philadelphia Car Depot,Philadelphia,PA,39.9909,-75.15
+D052,Pittsburgh Auto Sales,Pittsburgh,PA,40.4166,-79.9531
+D053,Allentown Pre-Owned,Allentown,PA,40.6279,-75.4483
+D054,Erie Auto Mart,Erie,PA,42.1249,-80.1128
+D055,Buffalo Auto Center,Buffalo,NY,42.8496,-78.8397
+D056,Rochester Motors,Rochester,NY,43.1556,-77.6398
+D057,Albany Car Depot,Albany,NY,42.6306,-73.7521
+D058,Syracuse Auto Sales,Syracuse,NY,43.0177,-76.1143
+D059,Yonkers Pre-Owned,Yonkers,NY,40.9559,-73.8781
+D060,Brooklyn Auto Mart,Brooklyn,NY,40.6732,-73.9273
